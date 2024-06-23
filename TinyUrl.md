@@ -24,7 +24,9 @@ For the purpose of this project, as Docker is hardware agnostic and can run on L
 ### It works like this:
 * In your browser, connect to the http://tiny/ URL
 * Paste the long URL you would like to convert into the "URL to be Converted:" text box.
-* Press the "Convert!" button and Voilà!.
+* Press the "Convert!" button and Voilà, you will be presented with a TinyUrl code that can be used instead of that long horrid URL.
+
+### The Details:
 
 
 
