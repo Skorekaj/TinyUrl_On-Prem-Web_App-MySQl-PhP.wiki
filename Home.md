@@ -1,4 +1,4 @@
-# Welcome to the Project-TinyUrl wiki page!
+# Welcome to the TinyUrl wiki page!
 
 ***
 
