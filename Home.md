@@ -2,6 +2,9 @@
 
 ***
 
+### Overview:
+![](https://github.com/Skorekaj/Project-TinyUrl/blob/main/Screenshot%202024-06-23%20at%2012.58.05.png?raw=true)
+
 In this project i'm creating a TinyURL web app which is a service that allows users to shorten long URLs into more manageable, shorter links. This can be particularly useful for sharing links on social media, in emails, or in any context where space is limited. 
 
 The point of this app is to convert a long URL like the below:<br>
@@ -10,10 +13,6 @@ The point of this app is to convert a long URL like the below:<br>
 and compress that URL to something like this:<br>
 (http://tiny/?e4r5t)<br>
 
-For the purpose of this project, as Docker is hardware agnostic and can run on Linux, Windows, Mac and the on-prem server OS/HW details will be ignored.
-
-### Overview:
-![](https://github.com/Skorekaj/Project-TinyUrl/blob/main/Screenshot%202024-06-23%20at%2012.58.05.png?raw=true)
 
 ### The build consists of:
 * 1 on-prem server, where docker have been installed prior.
