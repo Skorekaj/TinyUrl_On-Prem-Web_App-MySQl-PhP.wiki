@@ -2,7 +2,7 @@
 
 ***
 
-In this project i'm creating a TinyURL web app.
+In this project i'm creating a TinyURL web app and is a service that allows users to shorten long URLs into more manageable, shorter links. This can be particularly useful for sharing links on social media, in emails, or in any context where space is limited. 
 
 The point of this app is to convert a long URL like the below:<br>
 (https://aws.amazon.com/lightsail/?trk=ce1f55b8-6da8-4aa2-af36-3f11e9a449ae&sc_channel=ps&ef_id=Cj0KCQjwj9-zBhDyARIsAERjds3zRvfOF4yy732JVpa6TR30L43zxiCYHzgBMP_d5Rgk9QVlbYRKcSYaAnhYEALw_wcB:G:s&s_kwcid=AL!4422!3!433803620870!e!!g!!aws%20free%20tier!9762827897!98496538463&gclid=Cj0KCQjwj9-zBhDyARIsAERjds3zRvfOF4yy732JVpa6TR30L43zxiCYHzgBMP_d5Rgk9QVlbYRKcSYaAnhYEALw_wcB)
