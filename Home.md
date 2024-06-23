@@ -1,8 +1,6 @@
 # TinyUrl wiki
 
-***
 
-### Overview:
 ![](https://github.com/Skorekaj/Project-TinyUrl/blob/main/Screenshot%202024-06-23%20at%2012.58.05.png?raw=true)
 
 In this project i'm creating a TinyURL web app which is a service that allows users to shorten long URLs into more manageable, shorter links. This can be particularly useful for sharing links on social media, in emails, or in any context where space is limited. 
