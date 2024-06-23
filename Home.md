@@ -10,7 +10,7 @@ The point of this app is to convert a long URL like the below:<br>
 and compress that URL to something like this:<br>
 (http://tiny/?e4r5t)<br>
 
-For the purpose of this project, as Docker is hardware agnostic and can run on Linux, Windows and Mac the on-prem server OS/HW details will be ignored.
+For the purpose of this project, as Docker is hardware agnostic and can run on Linux, Windows, Mac and the on-prem server OS/HW details will be ignored.
 ![](https://github.com/Skorekaj/Project-TinyUrl/blob/main/Screenshot%202024-06-23%20at%2012.58.05.png?raw=true)
 
 ### The build consists of:
@@ -27,7 +27,8 @@ For the purpose of this project, as Docker is hardware agnostic and can run on L
 * Press the "Convert!" button and Voilà, you will be presented with a TinyUrl code that can be used instead of that long horrid URL.
 
 ### The Details:
-
+* There is just one page in the web folder called index.php.
+* Index.php contains 
 
 
  
