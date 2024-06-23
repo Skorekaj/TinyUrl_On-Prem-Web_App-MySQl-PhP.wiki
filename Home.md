@@ -19,7 +19,7 @@ For the purpose of this project, as Docker is hardware agnostic and can run on L
 * 1 on-prem server, where docker have been installed prior.
 * 1 Docker container, running the official MySQL docker image (https://hub.docker.com/_/mysql) 
 * 1 Docker container, running an Ubuntu Linux base image (https://hub.docker.com/_/ubuntu) where apache and PHP have been installed.
-* SQL script to setup and create a new database (Tiny) with the relevant table (TinyUrl) to store the Urls. 
+* SQL script to setup and create a new database (Tiny) with the relevant table (TinyUrl) to store the data. 
 * index.php page that has the HTML and PHP code to run the app.
 
 
