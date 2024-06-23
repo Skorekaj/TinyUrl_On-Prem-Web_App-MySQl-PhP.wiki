@@ -12,7 +12,8 @@ and compress that URL to something like this:<br>
 
 For the purpose of this project, as Docker is hardware agnostic and can run on Linux, Windows, Mac and the on-prem server OS/HW details will be ignored.
 
-### ![](https://github.com/Skorekaj/Project-TinyUrl/blob/main/Screenshot%202024-06-23%20at%2012.58.05.png?raw=true)
+### 
+![](https://github.com/Skorekaj/Project-TinyUrl/blob/main/Screenshot%202024-06-23%20at%2012.58.05.png?raw=true)
 
 ### The build consists of:
 * 1 on-prem server, where docker have been installed prior.
