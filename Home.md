@@ -24,14 +24,14 @@ For the purpose of this project, as Docker is hardware agnostic and can run on L
 
 
 ### It works like this:
-* In your browser, connect to the http://tiny/ URL
+* In your browser, connect to the http://tiny/ URL.
 * Paste the long URL you would like to convert into the "URL to be Converted:" text box.
 * Press the "Convert!" button and Voilà, you will be presented with a TinyUrl code that can be used instead of that long horrid URL.
 
 ### The Details:
 * There is just one page in the web folder called index.php.
 * The index.php page contains the HTML code for the form in addition to the PHP code.
-* The PHP code, checks when the page is loaded if there is a "TinyUrl code" in the URL and if so looks up the code in the SQL server and if it finds a match, redirects you to the long URL. If not the form is loaded and you can generate a TinyUrl code by pasting in the long URL in the text box. The PHP code will then generate a 5 digit code that is used as a reference to the original long url and update the database and you can now use the TinyURL to get to the original url by simply pasting http://tiny/?<5 digit code>
+* The PHP code, checks when the page is loaded if there is a "TinyUrl code" in the URL and if so looks up the code in the SQL server and if it finds a match, redirects you to the long URL. If not the form is loaded and you can generate a TinyUrl code by pasting in the long URL in the text box. The PHP code will then generate a 5 digit code that is used as a reference to the original long url and update the database and you can now use the TinyURL to get to the original url by simply pasting "http://tiny/?<5 digit code>"
 
 
 
